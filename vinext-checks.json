@@ -1,0 +1,6 @@
+[
+ {"path":"/","text":"node-apis"},
+ {"path":"/api/thumb","contentType":"image/webp"},
+ {"path":"/api/digest","method":"POST","json":{"a":1},"contentType":"application/json"},
+ {"path":"/no-such-page","status":404}
+]
